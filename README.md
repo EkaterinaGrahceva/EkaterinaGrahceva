@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💻 Ekaterina Gracheva  
+### *Manual & Automated QA Engineer*
 
-<!--
-**EkaterinaGrahceva/EkaterinaGrahceva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+👋 **Hi, I'm Ekaterina** – a beginner QA Engineer with a solid background in manual and automated testing after completing Yandex Practicum's intensive course.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⚙️ **My automation stack:** Java + JUnit, Selenium and REST Assured for API testing.
+
+📋 **Skilled in:** test design, bug reporting, Git, GitHub, Postman, and SQL.
+
+📁 **In this portfolio:** manual test cases, bug reports, and automated test suites for web and API projects.
+
+🎯 **Looking for:** my first QA role – detail-oriented, curious, and ready to contribute.
+
+---
+
+🔗 *Let's connect – feel free to explore my projects below!*
